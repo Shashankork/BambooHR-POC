@@ -1,0 +1,37 @@
+{"properties": [
+  {
+    "name": "bamboohr.subdomain",
+    "type": "java.lang.String",
+    "description": "A description for 'bamboohr.subdomain'"
+  },
+  {
+    "name": "bamboohr.api.key",
+    "type": "java.lang.String",
+    "description": "A description for 'bamboohr.api.key'"
+  },
+  {
+    "name": "bamboohr.base.url",
+    "type": "java.lang.String",
+    "description": "A description for 'bamboohr.base.url'"
+  },
+  {
+    "name": "domain",
+    "type": "java.lang.String",
+    "description": "A description for 'domain'"
+  },
+  {
+    "name": "api.key",
+    "type": "java.lang.String",
+    "description": "A description for 'api.key'"
+  },
+  {
+    "name": "api.key",
+    "type": "java.lang.String",
+    "description": "A description for 'api.key'"
+  },
+  {
+    "name": "bamboohr.domain",
+    "type": "java.lang.String",
+    "description": "A description for 'bamboohr.domain'"
+  }
+]}
